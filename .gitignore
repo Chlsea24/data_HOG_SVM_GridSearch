@@ -1,0 +1,45 @@
+# PYTHON ENVIRONMENT
+venv/
+venv_c/
+.env
+*.env
+
+# PYTHON CACHE
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+*.egg
+build/
+dist/
+
+# NOTEBOOKS
+*.ipynb
+.ipynb_checkpoints/
+
+# OS FILES
+.DS_Store
+Thumbs.db
+
+# EDITOR / IDE
+.vscode/
+.idea/
+
+# STREAMLIT
+.streamlit/secrets.toml
+
+# MODEL FILES
+# app/saved_model/*.pkl
+# app/saved_model/*.joblib
+
+# TEMPORARY / CACHE
+*.log
+tmp/
+temp/
+uploads/
+cache/
+
+# Codespaces
+.devcontainer/
